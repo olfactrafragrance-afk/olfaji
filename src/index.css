@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #050505;
+    color: #f2ece0;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #050505;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0a0908;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #3d321c;
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #9e7b20;
+  }
+}
+
+@layer components {
+  .gold-text {
+    background: linear-gradient(135deg, #fbf0cf 0%, #dfc06c 42%, #b78d24 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold-gradient px-6 py-3 text-sm font-semibold tracking-wide text-[#0B0906] transition duration-200 hover:brightness-110 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-outline-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold-400/50 bg-transparent px-6 py-3 text-sm font-medium tracking-wide text-gold-200 transition duration-200 hover:border-gold-300 hover:bg-gold-400/10 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .card-luxury {
+    @apply rounded-2xl border border-gold-400/20 bg-[#0D0B09] transition duration-300;
+  }
+
+  .input-luxury {
+    @apply w-full rounded-xl border border-gold-400/25 bg-[#090807] px-4 py-3 text-sm text-ivory-50 placeholder:text-ivory-400/60 focus:border-gold-400 focus:outline-none focus:ring-2 focus:ring-gold-400/20 transition;
+  }
+
+  .label-luxury {
+    @apply mb-1.5 block text-xs font-medium uppercase tracking-[0.14em] text-gold-200/80;
+  }
+
+  .gold-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.45) 50%, transparent 100%);
+  }
+}
+
+/* Blend black-background official logo smoothly into dark surfaces */
+.logo-blend {
+  mix-blend-mode: lighten;
+}
